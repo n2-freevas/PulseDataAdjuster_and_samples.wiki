@@ -1,7 +1,14 @@
 # Pulse Data Adjuster について
 Pulse Data Adjuster (PDA)は、任意のサンプル数を持つデータ対するフィルタイリング・整列・その他加工を行えるクラスオブジェクトライブラリです。
 このwikiでは、簡単なサンプルを用いたライブラリの使い方をまとめています。
-![](https://drive.google.com/file/d/14ZRGOAINlQRZO1AZqYWPq5lX3u2-2EP5/view?usp=sharing)
+![システムの概略図](wiki/img_for_wiki/1.png)
+私は触覚センサから得たサンプルをLabStreamingLayerという収録システムに通し、システムが出力するxdfファイルを扱います。xdfファイルには、収録したサンプルはもちろん、サンプル一つ一つに対して与えられたタイムスタンプ、収録の状況を示したヘッダーなど、さまざまな情報が格納されています。当リポジトリの「exp ○○」ファイルの中にあるuntitledsはすべてこのxdfファイルです
+
+当wikiでは、リポジトリ内のコードとxdfファイルを参考にしつつ使用方法を説明するものとなっています。LabStreamingLayerの使用方法・触覚センサの使用方法については割愛させていただきますため、当wikiのターゲットは、「何らかのデバイスをLabStreamingLayerで収録して、xdfファイルをゲットした！さて、解析しよう！」という方に向けてです。
+
+***
+
+
 # PDAの使い方
 ## xdf readerについて
 xdr_reader.pyは、xdfファイルをPDAで扱えるデータ形式にパースするクラスオブジェクトです。
