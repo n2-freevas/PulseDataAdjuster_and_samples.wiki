@@ -6,11 +6,14 @@
 
 　当wikiでは、リポジトリ内のコードとxdfファイルを参考にしつつ使用方法を説明するものとなっています。LabStreamingLayerの使用方法・触覚センサの使用方法については割愛させていただきますため、当wikiのターゲットは、「何らかのデバイスをLabStreamingLayerで収録して、xdfファイルをゲットした！さて、解析しよう！」という方に向けてです。
 
+加えて、このコードたちはpythonを用いてコーディングされており、python初級者～中級者レベルの
+
 
 # PDAの使い方
 ## xdf readerについて
+　xdr_reader.pyは、xdfファイルをPDAで扱えるデータ形式にパースするクラスオブジェクトです。参考コード:_part_test.pyを参考に使い方を追います。
 ![xdf_readerの呼び出し](wiki/img_for_wiki/2.png)
-=======
-　xdr_reader.pyは、xdfファイルをPDAで扱えるデータ形式にパースするクラスオブジェクトです。参考コード:_part_test.pyを参考に使い方を追います。この
-
+　まず、xdf_readerとPulseDataAdjusterをimportしてください。xdfReaderクラスは、
+`exp = xr.xdfReader(file_path='',show=Boolean)`
+で呼び出します。変数`exp`にクラスオブジェクトが格納されています。
 ### クラスオブジェクトxdfReaderの呼び出し
