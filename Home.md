@@ -20,7 +20,7 @@
 　まず、xdf_readerとPulseDataAdjusterをimportしてください。xdfReaderクラスは、`exp = xr.xdfReader(file_path='',show=Boolean)`
 で呼び出します。変数`exp`に呼び出したクラスオブジェクトが格納されています。この時点で`exp`には、xdfファイルの全データがpython用に変形されて保存されます。
 
-### データの大雑把な確認
+## データの大雑把な確認
 pythonではクラスオブジェクトに対して`exp.○○`とすることで、クラス内関数を呼びだせます。
 `findStreamName()`と`samplingRateVerify()`もまたxdf readerの持つ関数です。
 
@@ -45,6 +45,16 @@ pythonではクラスオブジェクトに対して`exp.○○`とすること�
 
 ![find_peak関数](wiki/img_for_wiki/6.png)
 
-`DataAdjuster`のほどんどすべての関数は`show`という引数を持っています。これを真にして実行すると、グラフを表示することができます。たとえば、先のピーク検出に対いてグラフ表示をすると以下のようなグラフを出力します。
+`DataAdjuster`のほどんどすべての関数は`show`という引数を持っています。これを真にして実行すると、グラフを表示することができます。たとえば、先のピーク検出に対いてグラフ表示をすると以下のようなグラフを出力します。図は時系列の一部を拡大しています。表示の方法が気に食わなければ、`DataAdjuster`内の関数`showGraph()`を変更すればよいです。
+`show=True`としたときのアクセス先はすべてこの関数です。
 
 ![ピーク検出の結果](wiki/img_for_wiki/7.png)
+
+## サンプルで用いたDataAdjusterの関数と、信号処理フロー
+　
+
+![PDAでの信号処理フロー](wiki/img_for_wiki/8.png)
+
+
+
+#PDAの全関数のリファレンス
