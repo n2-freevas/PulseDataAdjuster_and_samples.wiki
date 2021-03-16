@@ -13,8 +13,7 @@
 ## xdf readerについて
 　xdr_reader.pyは、xdfファイルをPDAで扱えるデータ形式にパースするクラスオブジェクトです。参考コード:_part_test.pyを参考に使い方を追います。
 ![xdf_readerの呼び出し](wiki/img_for_wiki/2.png)
-　まず、xdf_readerとPulseDataAdjusterをimportしてください。xdfReaderクラスは、
-`exp = xr.xdfReader(file_path='',show=Boolean)`
-で呼び出します。変数`exp`にクラスオブジェクトが格納されています。
+　まず、xdf_readerとPulseDataAdjusterをimportしてください。xdfReaderクラスは、`exp = xr.xdfReader(file_path='',show=Boolean)`
+で呼び出します。変数`exp`に呼び出したクラスオブジェクトが格納されています。この時点で`exp`には、xdfファイルの全データがpython用に変形されて保存されます。
 
 ### クラスオブジェクトxdfReaderの呼び出し
