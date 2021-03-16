@@ -3,4 +3,5 @@ Pulse Data Adjuster (PDA)は、任意のサンプル数を持つデータ対す�
 このwikiでは、簡単なサンプルを用いたライブラリの使い方をまとめています。
 
 # PDAの使い方
-## 
+## xdf readerについて
+xdrReader.pyは、xdfファイルを
