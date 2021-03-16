@@ -9,7 +9,7 @@
 
 # PDAの使い方
 ## xdf readerについて
-![システムの概略図](wiki/img_for_wiki/2.png)
+![xdf_readerの呼び出し](wiki/img_for_wiki/2.png)
 =======
 　xdr_reader.pyは、xdfファイルをPDAで扱えるデータ形式にパースするクラスオブジェクトです。参考コード:_part_test.pyを参考に使い方を追います。この
 
